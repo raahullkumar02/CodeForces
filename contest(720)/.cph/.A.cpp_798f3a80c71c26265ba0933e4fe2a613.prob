@@ -1,0 +1,1 @@
+{"name":"Local: A","url":"d:\\CodeForces\\contest(720)\\A.cpp","tests":[{"id":1771515458738,"input":"3\n5 3\n13 2\n7 11\n","output":"YES\r\n5 15 20\r\nYES\r\n13 26 39\r\nYES\r\n7 77 84\r\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CodeForces\\contest(720)\\A.cpp","group":"local","local":true}

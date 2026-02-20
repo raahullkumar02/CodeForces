@@ -1,0 +1,1 @@
+{"name":"Local: A","url":"d:\\CodeForces\\contest(270)\\A.cpp","tests":[{"id":1771092116748,"input":"15","output":"6 9"},{"id":1771092130509,"input":"23 ","output":"8 15"},{"id":1771092283522,"input":"12","output":"4 8"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CodeForces\\contest(270)\\A.cpp","group":"local","local":true}
